@@ -16,17 +16,17 @@
             <a href="#why-us">Why Us</a>
             <a href="#contact">Contact</a>
         </nav>
-        <button class="btn-nav">Get a Free Audit</button>
+        <a href="#contact" class="btn-nav">Get a Free Audit</a>
     </header>
 
     <section id="hero">
         <div class="hero-text">
             <h1>Protect Your Digital Assets From Cyber Threats</h1>
             <p>We provide advanced cybersecurity services, threat detection, and data protection tailored for your business integrity.</p>
-            <button class="btn-main">Explore Services</button>
+            <a href="#services" class="btn-main">Explore Services</a>
         </div>
     </section>
-    
+
     <section id="services">
         <h2>Our Security Services</h2>
         <div class="services-grid">
@@ -55,19 +55,27 @@
 
     <section id="contact">
         <h2>Request a Security Consultation</h2>
-        <form>
+        <form id="consultForm">
             <input type="text" placeholder="Your Name" required>
             <input type="email" placeholder="Business Email" required>
             <textarea placeholder="Tell us about your security needs" rows="5" required></textarea>
             <button type="submit">Submit Request</button>
+            <p class="form-status" id="formStatus" role="status"></p>
         </form>
     </section>
 
     <footer>
         <p>&copy; 2026 SecureShield. All rights reserved to Mariam Mousa.</p>
-          <a href="https://mariam-mousa223.github.io/Portfolio/" class="back-link">Back to Portfolio</a>
-
+        <a href="https://mariam-mousa223.github.io/Portfolio/" class="back-link">Back to Portfolio</a>
     </footer>
+
+    <script>
+        document.getElementById('consultForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            this.reset();
+            document.getElementById('formStatus').textContent = 'Thank you! Your request has been received. (Demo form)';
+        });
+    </script>
 
 </body>
 </html>
